@@ -5,6 +5,7 @@ pom.xml.releaseBackup
 pom.xml.versionsBackup
 pom.xml.next
 bd.properties
+db.restaurar
 cine.properties
 release.properties
 dependency-reduced-pom.xml
