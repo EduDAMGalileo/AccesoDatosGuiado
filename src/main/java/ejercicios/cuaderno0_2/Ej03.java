@@ -20,10 +20,8 @@ public class Ej03 {
 	public static void main(String[] args) {
 		String bien = "jdbc:postgresql://localhost:5432/cine";
 		intenta("Todo correcto",   bien, "app_cine", "admin");
-		intenta("Puerto erróneo",  "jdbc:postgresql://localhost:5433/cine",
-				"app_cine", "admin");
-		intenta("Base inexistente", "jdbc:postgresql://localhost:5432/cines",
-				"app_cine", "admin");
+		intenta("Puerto erróneo",  "jdbc:postgresql://localhost:5433/cine",	"app_cine", "admin");
+		intenta("Base inexistente", "jdbc:postgresql://localhost:5432/cines", "app_cine", "admin");
 		intenta("Clave errónea",   bien, "app_cine", "otra-clave");
 		intenta("Usuario inventado", bien, "app_cinema", "clave-app-cine");
 	}

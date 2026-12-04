@@ -1,4 +1,4 @@
-package basesDatos;
+package basesDatos.conexion;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -6,7 +6,7 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
 
-import basesDatos.Configuracion.ConfiguracionInvalidaException;
+import basesDatos.conexion.Configuracion.ConfiguracionInvalidaException;
 
 
 //Ahora parece mucho más largo, pero es mejor crear una clase configuración para la conexión.

@@ -1,4 +1,4 @@
-package basesDatos;
+package basesDatos.conexion;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -37,6 +37,7 @@ public class PruebaConexionDecente {
             if (rs.next()) {
                 System.out.println("Alumnos: " + rs.getInt(1));
             }
+            
 
         } catch (SQLException e) {
             System.err.println("No ha podido consultarse: " + e.getMessage());

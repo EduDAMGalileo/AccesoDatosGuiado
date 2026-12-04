@@ -1,4 +1,4 @@
-package basesDatos;
+package basesDatos.conexion;
 
 import java.io.IOException;
 import java.io.Reader;
@@ -6,6 +6,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Properties;
 
+//Clase que se encarga de leer el fichero de propiedades, de forma general
 public final class Configuracion {
 
     private static final String FICHERO_POR_DEFECTO = "bd.properties";

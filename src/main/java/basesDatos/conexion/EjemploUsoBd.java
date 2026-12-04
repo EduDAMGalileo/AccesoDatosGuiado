@@ -1,4 +1,4 @@
-package basesDatos;
+package basesDatos.conexion;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
