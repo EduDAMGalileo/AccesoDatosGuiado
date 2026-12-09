@@ -1,0 +1,7 @@
+# Copia este fichero como 'db.restaurar' y pon tus credenciales reales.
+# IMPORTANTE: No subas 'db.restaurar' a Git (añádelo a tu .gitignore).
+
+bd.url=jdbc:postgresql://localhost:5432/cine
+bd.usuario=admin_cine
+bd.clave=admin
+bd.script=recursos/cine.sql
