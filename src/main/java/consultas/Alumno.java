@@ -81,6 +81,10 @@ public class Alumno {
     public List<Matricula> getMatriculas() {
         return matriculas;
     }
+    
+    public void setMatriculas(List<Matricula> matriculas) {
+        this.matriculas = matriculas;
+    }
 
     @Override
     public String toString() {
