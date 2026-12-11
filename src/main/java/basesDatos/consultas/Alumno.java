@@ -1,4 +1,4 @@
-package consultas;
+package basesDatos.consultas;
 
 import java.time.LocalDate;
 import java.util.ArrayList;

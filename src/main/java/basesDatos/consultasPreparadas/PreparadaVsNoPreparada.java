@@ -1,4 +1,4 @@
-package consultasPreparadas;
+package basesDatos.consultasPreparadas;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -12,7 +12,7 @@ import java.util.Scanner;
 import basesDatos.conexion.Bd;
 
 
-public class PreparavaVsNoPreparada {
+public class PreparadaVsNoPreparada {
 
 	public static void main(String[] args) {
 		try (Scanner sc = new Scanner(System.in)) {

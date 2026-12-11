@@ -18,7 +18,8 @@ public final class Bd {
 	private static final Properties CFG = new Properties();
 
 	static {
-		try (Reader r = Files.newBufferedReader(Path.of("rodadura.properties"), StandardCharsets.UTF_8)) {
+		try (Reader r = Files.newBufferedReader(Path.of("rodadura.properties"),
+				StandardCharsets.UTF_8)) {
 			CFG.load(r);
 		} catch (IOException e) {
 			throw new UncheckedIOException("No se pudo leer rodadura.properties", e);
@@ -35,6 +36,5 @@ public final class Bd {
 				CFG.getProperty("bd.url"),
 				CFG.getProperty("bd.usuario"),
 				CFG.getProperty("bd.clave"));
-		
 	}
 }

@@ -1,4 +1,4 @@
-package consultas;
+package basesDatos.consultas;
 
 
 import java.sql.Connection;
